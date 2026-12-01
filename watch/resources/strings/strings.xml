@@ -1,0 +1,17 @@
+<strings>
+    <string id="AppName">Venu Plus</string>
+
+    <string id="WebhookUrlTitle">Export webhook URL (https)</string>
+    <string id="WebhookTokenTitle">Webhook bearer token (optional)</string>
+    <string id="ExportEnabledTitle">Background export</string>
+    <string id="ExportIntervalTitle">Export every (minutes, min 5)</string>
+    <string id="HrHighTitle">Workout high HR alert (bpm, 0 = off)</string>
+    <string id="HrLowTitle">Workout low HR alert (bpm, 0 = off)</string>
+    <string id="Action1NameTitle">Quick action 1 name</string>
+    <string id="Action1UrlTitle">Quick action 1 URL (POST)</string>
+    <string id="Action2NameTitle">Quick action 2 name</string>
+    <string id="Action2UrlTitle">Quick action 2 URL (POST)</string>
+    <string id="Action3NameTitle">Quick action 3 name</string>
+    <string id="Action3UrlTitle">Quick action 3 URL (POST)</string>
+    <string id="ActionTokenTitle">Quick action bearer token (optional)</string>
+</strings>

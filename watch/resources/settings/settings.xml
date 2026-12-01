@@ -1,0 +1,41 @@
+<settings>
+    <setting propertyKey="@Properties.webhookUrl" title="@Strings.WebhookUrlTitle">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
+    <setting propertyKey="@Properties.webhookToken" title="@Strings.WebhookTokenTitle">
+        <settingConfig type="password"/>
+    </setting>
+    <setting propertyKey="@Properties.exportEnabled" title="@Strings.ExportEnabledTitle">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.exportIntervalMin" title="@Strings.ExportIntervalTitle">
+        <settingConfig type="numeric" min="5" max="1440"/>
+    </setting>
+    <setting propertyKey="@Properties.hrHigh" title="@Strings.HrHighTitle">
+        <settingConfig type="numeric" min="0" max="230"/>
+    </setting>
+    <setting propertyKey="@Properties.hrLow" title="@Strings.HrLowTitle">
+        <settingConfig type="numeric" min="0" max="230"/>
+    </setting>
+    <setting propertyKey="@Properties.action1Name" title="@Strings.Action1NameTitle">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
+    <setting propertyKey="@Properties.action1Url" title="@Strings.Action1UrlTitle">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
+    <setting propertyKey="@Properties.action2Name" title="@Strings.Action2NameTitle">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
+    <setting propertyKey="@Properties.action2Url" title="@Strings.Action2UrlTitle">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
+    <setting propertyKey="@Properties.action3Name" title="@Strings.Action3NameTitle">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
+    <setting propertyKey="@Properties.action3Url" title="@Strings.Action3UrlTitle">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
+    <setting propertyKey="@Properties.actionToken" title="@Strings.ActionTokenTitle">
+        <settingConfig type="password"/>
+    </setting>
+</settings>

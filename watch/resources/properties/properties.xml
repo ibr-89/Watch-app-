@@ -1,0 +1,15 @@
+<properties>
+    <property id="webhookUrl" type="string"></property>
+    <property id="webhookToken" type="string"></property>
+    <property id="exportEnabled" type="boolean">false</property>
+    <property id="exportIntervalMin" type="number">30</property>
+    <property id="hrHigh" type="number">0</property>
+    <property id="hrLow" type="number">0</property>
+    <property id="action1Name" type="string"></property>
+    <property id="action1Url" type="string"></property>
+    <property id="action2Name" type="string"></property>
+    <property id="action2Url" type="string"></property>
+    <property id="action3Name" type="string"></property>
+    <property id="action3Url" type="string"></property>
+    <property id="actionToken" type="string"></property>
+</properties>

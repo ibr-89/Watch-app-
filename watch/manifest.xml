@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <!--
+        App UUID is shared with the Android and iOS companion apps (see docs/PROTOCOL.md).
+        If you change it here, change APP_ID in android/ and ios/ too.
+    -->
+    <iq:application id="1cf5c75bb48e4a989021438e113d44ac"
+                    type="watch-app"
+                    name="@Strings.AppName"
+                    entry="VenuPlusApp"
+                    launcherIcon="@Drawables.LauncherIcon"
+                    minApiLevel="4.2.0"
+                    version="0.1.0">
+        <iq:products>
+            <iq:product id="venu3"/>
+            <iq:product id="venu3s"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="Background"/>
+            <iq:uses-permission id="Communications"/>
+            <iq:uses-permission id="Fit"/>
+            <iq:uses-permission id="FitContributor"/>
+            <iq:uses-permission id="Positioning"/>
+            <iq:uses-permission id="Sensor"/>
+            <iq:uses-permission id="SensorHistory"/>
+            <iq:uses-permission id="UserProfile"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

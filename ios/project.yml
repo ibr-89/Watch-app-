@@ -1,0 +1,38 @@
+# Generate the Xcode project with XcodeGen:  brew install xcodegen && cd ios && xcodegen
+name: VenuPlus
+options:
+  bundleIdPrefix: com.venuplus
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  ConnectIQ:
+    url: https://github.com/garmin/connectiq-companion-app-sdk-ios
+    branch: main
+targets:
+  VenuPlus:
+    type: application
+    platform: iOS
+    sources: [VenuPlus]
+    dependencies:
+      - package: ConnectIQ
+    info:
+      path: VenuPlus/Info.plist
+      properties:
+        CFBundleDisplayName: Venu Plus
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        # Garmin Connect returns the device selection to this URL scheme.
+        CFBundleURLTypes:
+          - CFBundleURLName: com.venuplus.companion
+            CFBundleURLSchemes: [venuplus-ciq]
+        LSApplicationQueriesSchemes: [gcm-ciq]
+        NSBluetoothAlwaysUsageDescription: Venu Plus talks to your Garmin watch over Bluetooth.
+        UIBackgroundModes: [bluetooth-central]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.venuplus.companion
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
